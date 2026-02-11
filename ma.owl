@@ -9,13 +9,13 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ma.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ma/releases/2026-01-30/ma.owl"/>
-        <oboInOwl:auto-generated-by>OBO-Edit 2.3.1</oboInOwl:auto-generated-by>
-        <oboInOwl:date>30:01:2026 11:49</oboInOwl:date>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ma/releases/2026-02-11/ma.owl"/>
+        <oboInOwl:auto-generated-by>Protege 5.6.0</oboInOwl:auto-generated-by>
+        <oboInOwl:date>11:02:2026 09:00</oboInOwl:date>
         <oboInOwl:default-namespace>adult_mouse_anatomy.gxd</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
         <oboInOwl:saved-by>terryh</oboInOwl:saved-by>
-        <owl:versionInfo>2026-01-30</owl:versionInfo>
+        <owl:versionInfo>2026-02-11</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -49473,6 +49473,66 @@
         <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
         <oboInOwl:id>MA:0003257</oboInOwl:id>
         <rdfs:label>plantaris</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003258 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003258">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <oboInOwl:hasDbXref>EMAPA:19096</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003258</oboInOwl:id>
+        <rdfs:label>lumbar artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003259 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003259">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <oboInOwl:hasDbXref>EMAPA:36687</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003259</oboInOwl:id>
+        <rdfs:label>lateral caudal artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003260 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003260">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <oboInOwl:hasDbXref>EMAPA:37093</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003260</oboInOwl:id>
+        <rdfs:label>labyrinthine artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003261 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003261">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <oboInOwl:hasDbXref>EMAPA:37103</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003261</oboInOwl:id>
+        <rdfs:label>median artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003262 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003262">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <oboInOwl:hasDbXref>EMAPA:19214</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003262</oboInOwl:id>
+        <rdfs:label>median sacral artery</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 
