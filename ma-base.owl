@@ -10,14 +10,14 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ma/ma-base.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ma/releases/2026-02-11/ma-base.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ma/releases/2026-02-24/ma-base.owl"/>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/IAO_8000001"/>
         <oboInOwl:auto-generated-by>Protege 5.6.0</oboInOwl:auto-generated-by>
-        <oboInOwl:date>11:02:2026 09:00</oboInOwl:date>
+        <oboInOwl:date>24:02:2026 12:00</oboInOwl:date>
         <oboInOwl:default-namespace>adult_mouse_anatomy.gxd</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
         <oboInOwl:saved-by>terryh</oboInOwl:saved-by>
-        <owl:versionInfo>2026-02-11</owl:versionInfo>
+        <owl:versionInfo>2026-02-24</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -49500,10 +49500,10 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003261">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
-        <oboInOwl:hasDbXref>EMAPA:37103</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>EMAPA:19214</oboInOwl:hasDbXref>
         <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
         <oboInOwl:id>MA:0003261</oboInOwl:id>
-        <rdfs:label>median artery</rdfs:label>
+        <rdfs:label>median sacral artery</rdfs:label>
     </owl:Class>
     
 
@@ -49511,11 +49511,2020 @@
     <!-- http://purl.obolibrary.org/obo/MA_0003262 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003262">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
-        <oboInOwl:hasDbXref>EMAPA:19214</oboInOwl:hasDbXref>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <oboInOwl:hasDbXref>EMAPA:19219</oboInOwl:hasDbXref>
         <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
         <oboInOwl:id>MA:0003262</oboInOwl:id>
-        <rdfs:label>median sacral artery</rdfs:label>
+        <rdfs:label>deep dorsal vein of penis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003263 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003263">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <oboInOwl:hasDbXref>EMAPA:19311</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003263</oboInOwl:id>
+        <rdfs:label>great cerebral vein of Galen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003264 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003264">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <oboInOwl:hasDbXref>EMAPA:19312</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003264</oboInOwl:id>
+        <rdfs:label>lingual vein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003265 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003265">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <oboInOwl:hasDbXref>EMAPA:26064</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003265</oboInOwl:id>
+        <rdfs:label>median sacral vein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003266 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003266">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <oboInOwl:hasDbXref>EMAPA:26064</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003266</oboInOwl:id>
+        <rdfs:label>deep iliac circumflex vein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003267 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003267">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001987"/>
+        <oboInOwl:hasDbXref>EMAPA:37429</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003267</oboInOwl:id>
+        <rdfs:label>inferior labial artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003268 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003268">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001987"/>
+        <oboInOwl:hasDbXref>EMAPA:37430</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003268</oboInOwl:id>
+        <rdfs:label>superior labial artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003269 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003269">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000233"/>
+        <oboInOwl:hasDbXref>EMAPA:18227</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003269</oboInOwl:id>
+        <rdfs:label>intercostal nerve</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003270 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003270">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001863"/>
+        <oboInOwl:hasDbXref>EMAPA:19193</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003270</oboInOwl:id>
+        <rdfs:label>trachealis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003271 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003271">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001287"/>
+        <oboInOwl:hasDbXref>EMAPA:35286</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003271</oboInOwl:id>
+        <rdfs:label>dilator pupillae</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003272 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003272">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002267"/>
+        <oboInOwl:hasDbXref>EMAPA:36220</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003272</oboInOwl:id>
+        <rdfs:label>adductor longus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003273 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003273">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002267"/>
+        <oboInOwl:hasDbXref>EMAPA:36221</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003273</oboInOwl:id>
+        <rdfs:label>adductor magnus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003274 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003274">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000606"/>
+        <oboInOwl:hasDbXref>EMAPA:36181</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003274</oboInOwl:id>
+        <rdfs:label>anconeus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003275 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003275">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000606"/>
+        <oboInOwl:hasDbXref>EMAPA:36183</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003275</oboInOwl:id>
+        <rdfs:label>tensor fasciae antebrachii</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003276 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003276">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000600"/>
+        <oboInOwl:hasDbXref>EMAPA:36187</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003276</oboInOwl:id>
+        <rdfs:label>extensor carpi radialis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003277 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003277">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000600"/>
+        <oboInOwl:hasDbXref>EMAPA:36202</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003277</oboInOwl:id>
+        <rdfs:label>flexor digitorum superficialis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003278 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003278">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000684"/>
+        <oboInOwl:hasDbXref>EMAPA:36241</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003278</oboInOwl:id>
+        <rdfs:label>quadratus femoris</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003279 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003279">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000678"/>
+        <oboInOwl:hasDbXref>EMAPA:36247</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003279</oboInOwl:id>
+        <rdfs:label>flexor digitorum brevis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003280 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003280">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000269"/>
+        <oboInOwl:hasDbXref>EMAPA:36652</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003280</oboInOwl:id>
+        <rdfs:label>levator palpebrae superioris</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003281 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003281">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000358"/>
+        <oboInOwl:hasDbXref>EMAPA:37454</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003281</oboInOwl:id>
+        <rdfs:label>bulbospongiosus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003282 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003282">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000011"/>
+        <oboInOwl:hasDbXref>EMAPA:37848</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003282</oboInOwl:id>
+        <rdfs:label>epineurium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003283 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003283">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000011"/>
+        <oboInOwl:hasDbXref>EMAPA:37849</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003283</oboInOwl:id>
+        <rdfs:label>perineurium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003284 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003284">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000187"/>
+        <oboInOwl:hasDbXref>EMAPA:36772</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003284</oboInOwl:id>
+        <rdfs:label>retrosplenial cortex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003285 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003285">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000187"/>
+        <oboInOwl:hasDbXref>EMAPA:38071</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003285</oboInOwl:id>
+        <rdfs:label>infralimbic area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003286 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003286">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000975"/>
+        <oboInOwl:hasDbXref>EMAPA:38248</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003286</oboInOwl:id>
+        <rdfs:label>lateral olfactory tract</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003287 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003287">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000201"/>
+        <oboInOwl:hasDbXref>EMAPA:35221</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003287</oboInOwl:id>
+        <rdfs:label>cerebellum molecular layer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003288 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003288">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002742"/>
+        <oboInOwl:hasDbXref>EMAPA:36899</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003288</oboInOwl:id>
+        <rdfs:label>superior cerebellar peduncle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003289 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003289">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000203"/>
+        <oboInOwl:hasDbXref>EMAPA:37819</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003289</oboInOwl:id>
+        <rdfs:label>cerebellum interpositus nucleus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003290 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003290">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002967"/>
+        <oboInOwl:hasDbXref>EMAPA:37403</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003290</oboInOwl:id>
+        <rdfs:label>paramedian lobule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003291 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003291">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002927"/>
+        <oboInOwl:hasDbXref>EMAPA:35408</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003291</oboInOwl:id>
+        <rdfs:label>hippocampus molecular layer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003292 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003292">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000187"/>
+        <oboInOwl:hasDbXref>EMAPA:36808</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003292</oboInOwl:id>
+        <rdfs:label>mandibular lymph node</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003293 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003293">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000742"/>
+        <oboInOwl:hasDbXref>EMAPA:35530</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003293</oboInOwl:id>
+        <rdfs:label>lymph node primary follicle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003294 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003294">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002561"/>
+        <oboInOwl:hasDbXref>EMAPA:37754</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003294</oboInOwl:id>
+        <rdfs:label>stomach lesser curvature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003295 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003295">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002540"/>
+        <oboInOwl:hasDbXref>EMAPA:36439</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003295</oboInOwl:id>
+        <rdfs:label>predentin</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003296 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003296">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003160"/>
+        <oboInOwl:hasDbXref>EMAPA:25136</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003296</oboInOwl:id>
+        <rdfs:label>pterygoid muscle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003297 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003297">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000067"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002483"/>
+        <oboInOwl:hasDbXref>EMAPA:37131</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003297</oboInOwl:id>
+        <rdfs:label>cardiac vein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003298 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003298">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000070"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0002483"/>
+        <oboInOwl:hasDbXref>EMAPA:37836</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003298</oboInOwl:id>
+        <rdfs:label>coronary sinus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003299 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003299">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000115"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001904"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:17702</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003299</oboInOwl:id>
+        <rdfs:label>diaphragm central tendon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003300 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003300">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003134"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000430"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:17998</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003300</oboInOwl:id>
+        <rdfs:label>right lung middle lobe lobar bronchus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003301 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003301">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003005"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000471"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18509</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003301</oboInOwl:id>
+        <rdfs:label>patellar ligament</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003302 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003302">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000578"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000253"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18587</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003302</oboInOwl:id>
+        <rdfs:label>tensor tympani muscle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003303 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003303">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003203"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000336"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18664</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003303</oboInOwl:id>
+        <rdfs:label>rectum mesentery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003304 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003304">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003203"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000340"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18670</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003304</oboInOwl:id>
+        <rdfs:label>jejunum mesentery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003305 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003305">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0003203"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000335"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18942</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003305</oboInOwl:id>
+        <rdfs:label>colon mesentery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003306 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003306">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001738"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001739"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:29808</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003306</oboInOwl:id>
+        <rdfs:label>dorsal prostate gland</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003307 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003307">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000811"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000193"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36311</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003307</oboInOwl:id>
+        <rdfs:label>endopiriform nucleus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003308 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003308">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0000064"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000386"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36612</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003308</oboInOwl:id>
+        <rdfs:label>spiral artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003309 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003309">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MA_0001504"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001338"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37940</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003309</oboInOwl:id>
+        <rdfs:label>pubic symphysis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003310 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003310">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000182"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:16899</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003310</oboInOwl:id>
+        <rdfs:label>infundibular recess of 3rd ventricle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003311 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003311">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000341"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:17411</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003311</oboInOwl:id>
+        <rdfs:label>oral cavity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003312 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003312">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001301"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:17840</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003312</oboInOwl:id>
+        <rdfs:label>lens equatorial epithelium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003313 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003313">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002043"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18242</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003313</oboInOwl:id>
+        <rdfs:label>anterior spinal artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003314 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003314">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000341"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18289</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003314</oboInOwl:id>
+        <rdfs:label>epiglottis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003315 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003315">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000481"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18418</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003315</oboInOwl:id>
+        <rdfs:label>left superior vena cava</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003316 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003316">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000481"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18419</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003316</oboInOwl:id>
+        <rdfs:label>right superior vena cava</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003317 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003317">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000172"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18542</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003317</oboInOwl:id>
+        <rdfs:label>epithalamic recess</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003318 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003318">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001938"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18599</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003318</oboInOwl:id>
+        <rdfs:label>anterior communicating artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003319 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003319">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000014"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18769</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003319</oboInOwl:id>
+        <rdfs:label>hair</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003320 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003320">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000317"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18711</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003320</oboInOwl:id>
+        <rdfs:label>foramen ovale of chondrocranium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003321 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003321">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000317"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18712</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003321</oboInOwl:id>
+        <rdfs:label>foramen rotundum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003322 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003322">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000317"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18713</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003322</oboInOwl:id>
+        <rdfs:label>jugular foramen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003323 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003323">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000318"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18717</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003323</oboInOwl:id>
+        <rdfs:label>orbital fissure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003324 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003324">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001331"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18725</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003324</oboInOwl:id>
+        <rdfs:label>xiphisternum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003325 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003325">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000341"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18961</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003325</oboInOwl:id>
+        <rdfs:label>sublingual caruncle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003326 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003326">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000317"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19012</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003326</oboInOwl:id>
+        <rdfs:label>hypoglossal canal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003327 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003327">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002477"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19034</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003327</oboInOwl:id>
+        <rdfs:label>incisive canal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003328 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003328">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000070"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19059</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003328</oboInOwl:id>
+        <rdfs:label>cavernous sinus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003329 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003329">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000414"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19091</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003329</oboInOwl:id>
+        <rdfs:label>larynx aditus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003330 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003330">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001487"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19161</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003330</oboInOwl:id>
+        <rdfs:label>mandibular canal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003331 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003331">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000414"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19181</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003331</oboInOwl:id>
+        <rdfs:label>vocal folds</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003332 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003332">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000317"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19195</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003332</oboInOwl:id>
+        <rdfs:label>pituitary fossa</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003333 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003333">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000397"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19292</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003333</oboInOwl:id>
+        <rdfs:label>cauda epididymis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003334 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003334">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000397"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19293</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003334</oboInOwl:id>
+        <rdfs:label>corpus epididymis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003335 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003335">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0003145"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19317</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003335</oboInOwl:id>
+        <rdfs:label>proximal radio-ulnar joint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003336 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003336">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0003146"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:19322</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003336</oboInOwl:id>
+        <rdfs:label>annular ligament</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003337 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003337">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001356"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:25050</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003337</oboInOwl:id>
+        <rdfs:label>head of humerus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003338 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003338">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001330"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:25121</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003338</oboInOwl:id>
+        <rdfs:label>coracoid process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003339 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003339">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001330"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:25122</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003339</oboInOwl:id>
+        <rdfs:label>glenoid fossa of scapula</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003340 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003340">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000409"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:29745</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003340</oboInOwl:id>
+        <rdfs:label>septum of scrotum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003341 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003341">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002726"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:29856</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003341</oboInOwl:id>
+        <rdfs:label>corpus cavernosum of glans penis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003342 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003342">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000382"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:30821</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003342</oboInOwl:id>
+        <rdfs:label>body of clitoris</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003343 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003343">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000382"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:30829</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003343</oboInOwl:id>
+        <rdfs:label>glans clitoris</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003344 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003344">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000812"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:32666</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003344</oboInOwl:id>
+        <rdfs:label>brain subarachnoid space</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003345 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003345">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000152"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:35282</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003345</oboInOwl:id>
+        <rdfs:label>dermis papillary layer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003346 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003346">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000416"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:35433</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003346</oboInOwl:id>
+        <rdfs:label>alveolar septum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003347 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003347">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000366"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:35499</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003347</oboInOwl:id>
+        <rdfs:label>liver lobule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003348 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003348">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000170"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36067</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003348</oboInOwl:id>
+        <rdfs:label>interventricular foramen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003349 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003349">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000311"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36272</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003349</oboInOwl:id>
+        <rdfs:label>foramen transversarium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003350 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003350">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000913"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36446</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003350</oboInOwl:id>
+        <rdfs:label>visual cortex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003351 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003351">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002754"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36447</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003351</oboInOwl:id>
+        <rdfs:label>prelimbic area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003352 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003352">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000154"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36484</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003352</oboInOwl:id>
+        <rdfs:label>hair follicle dermal papilla</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003353 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003353">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002815"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36572</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003353</oboInOwl:id>
+        <rdfs:label>mandible condylar process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003354 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003354">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000408"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36632</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003354</oboInOwl:id>
+        <rdfs:label>corpus cavernosum of penis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003355 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003355">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001096"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36661</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003355</oboInOwl:id>
+        <rdfs:label>vomeronasal branch of olfactory nerve</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003356 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003356">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000916"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36731</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003356</oboInOwl:id>
+        <rdfs:label>somatosensory cortex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003357 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003357">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002484"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36747</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003357</oboInOwl:id>
+        <rdfs:label>iridocorneal angle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003358 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003358">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000816"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36942</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003358</oboInOwl:id>
+        <rdfs:label>mandible head</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003359 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003359">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000815"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36944</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003359</oboInOwl:id>
+        <rdfs:label>mandible coronoid process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003360 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003360">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000245"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:36961</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003360</oboInOwl:id>
+        <rdfs:label>otolithic membrane</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003361 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003361">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000120"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37037</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003361</oboInOwl:id>
+        <rdfs:label>pancreas vasculature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003362 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003362">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000200"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37402</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003362</oboInOwl:id>
+        <rdfs:label>paraflocculus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003363 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003363">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001331"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37443</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003363</oboInOwl:id>
+        <rdfs:label>body of sternum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003364 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003364">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001754"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37484</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003364</oboInOwl:id>
+        <rdfs:label>corniculate cartilage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003365 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003365">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002888"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37500</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003365</oboInOwl:id>
+        <rdfs:label>cutaneous muscle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003366 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003366">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001815"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37571</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003366</oboInOwl:id>
+        <rdfs:label>respiratory system basal lamina</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003367 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003367">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000744"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37661</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003367</oboInOwl:id>
+        <rdfs:label>lymph node follicular mantle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003368 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003368">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000253"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37778</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003368</oboInOwl:id>
+        <rdfs:label>tympanic cavity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003369 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003369">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000203"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37828</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003369</oboInOwl:id>
+        <rdfs:label>cingulum bundle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003370 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003370">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000265"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37834</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003370</oboInOwl:id>
+        <rdfs:label>conjunctival fornix</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003371 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003371">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000261"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37835</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003371</oboInOwl:id>
+        <rdfs:label>corneo-scleral junction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003372 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003372">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000075"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37837</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003372</oboInOwl:id>
+        <rdfs:label>crista terminalis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003373 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003373">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37868</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003373</oboInOwl:id>
+        <rdfs:label>foramen magnum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003374 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003374">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001360"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37890</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003374</oboInOwl:id>
+        <rdfs:label>head of fibula</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003375 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003375">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001360"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37892</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003375</oboInOwl:id>
+        <rdfs:label>body of fibula</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003376 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003376">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001360"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37893</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003376</oboInOwl:id>
+        <rdfs:label>lateral malleolus of fibula</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003377 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003377">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0002869"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37896</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003377</oboInOwl:id>
+        <rdfs:label>epiphyseal plate ossification zone</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003378 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003378">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000745"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37898</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003378</oboInOwl:id>
+        <rdfs:label>lymph node medullary sinus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003379 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003379">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000541"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37851</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003379</oboInOwl:id>
+        <rdfs:label>epaxial musculature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003380 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003380">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001483"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37914</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003380</oboInOwl:id>
+        <rdfs:label>nasal concha of ethmoid bone</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003381 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003381">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001491"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37932</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003381</oboInOwl:id>
+        <rdfs:label>palatine process of maxilla</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003382 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003382">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000394"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:37983</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003382</oboInOwl:id>
+        <rdfs:label>vagina orifice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003383 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003383">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000471"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38005</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003383</oboInOwl:id>
+        <rdfs:label>meniscus of knee</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003384 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003384">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0003119"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38087</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003384</oboInOwl:id>
+        <rdfs:label>dental alveolus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003385 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003385">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000183"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38193</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003385</oboInOwl:id>
+        <rdfs:label>subpallium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003386 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003386">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000191"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38245</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003386</oboInOwl:id>
+        <rdfs:label>hippocampus alveus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003387 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003387">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000275"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38270</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003387</oboInOwl:id>
+        <rdfs:label>lens cortex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003388 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003388">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0000167"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:38294</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003388</oboInOwl:id>
+        <rdfs:label>glia limitans</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003389 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003389">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:25113</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003389</oboInOwl:id>
+        <rdfs:label>occipital bone squamous part</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MA_0003390 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MA_0003390">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ma#part_of"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/MA_0001476"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasDbXref>EMAPA:18021</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>adult_mouse_anatomy.gxd</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MA:0003390</oboInOwl:id>
+        <rdfs:label>temporal bone squamous part</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 

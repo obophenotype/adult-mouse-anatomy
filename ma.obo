@@ -1,12 +1,12 @@
 format-version: 1.2
-data-version: releases/2026-02-11
-date: 11:02:2026 09:00
+data-version: releases/2026-02-24
+date: 24:02:2026 12:00
 saved-by: terryh
 auto-generated-by: Protege 5.6.0
 default-namespace: adult_mouse_anatomy.gxd
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 ontology: ma
-property_value: owl:versionInfo "2026-02-11" xsd:string
+property_value: owl:versionInfo "2026-02-24" xsd:string
 
 [Term]
 id: MA:0000001
@@ -19918,15 +19918,796 @@ is_a: MA:0000064 ! artery
 
 [Term]
 id: MA:0003261
-name: median artery
-xref: EMAPA:37103
+name: median sacral artery
+xref: EMAPA:19214
 is_a: MA:0000064 ! artery
 
 [Term]
 id: MA:0003262
-name: median sacral artery
-xref: EMAPA:19214
+name: deep dorsal vein of penis
+xref: EMAPA:19219
+is_a: MA:0000067 ! vein
+
+[Term]
+id: MA:0003263
+name: great cerebral vein of Galen
+xref: EMAPA:19311
+is_a: MA:0000067 ! vein
+
+[Term]
+id: MA:0003264
+name: lingual vein
+xref: EMAPA:19312
+is_a: MA:0000067 ! vein
+
+[Term]
+id: MA:0003265
+name: median sacral vein
+xref: EMAPA:26064
+is_a: MA:0000067 ! vein
+
+[Term]
+id: MA:0003266
+name: deep iliac circumflex vein
+xref: EMAPA:26064
+is_a: MA:0000067 ! vein
+
+[Term]
+id: MA:0003267
+name: inferior labial artery
+xref: EMAPA:37429
+is_a: MA:0001987 ! labial artery
+
+[Term]
+id: MA:0003268
+name: superior labial artery
+xref: EMAPA:37430
+is_a: MA:0001987 ! labial artery
+
+[Term]
+id: MA:0003269
+name: intercostal nerve
+xref: EMAPA:18227
+is_a: MA:0000233 ! spinal nerve
+
+[Term]
+id: MA:0003270
+name: trachealis
+xref: EMAPA:19193
+is_a: MA:0001863 ! trachea smooth muscle
+
+[Term]
+id: MA:0003271
+name: dilator pupillae
+xref: EMAPA:35286
+is_a: MA:0001287 ! iris muscle
+
+[Term]
+id: MA:0003272
+name: adductor longus
+xref: EMAPA:36220
+is_a: MA:0002267 ! adductor group (leg)
+
+[Term]
+id: MA:0003273
+name: adductor magnus
+xref: EMAPA:36221
+is_a: MA:0002267 ! adductor group (leg)
+
+[Term]
+id: MA:0003274
+name: anconeus
+xref: EMAPA:36181
+is_a: MA:0000606 ! upper arm muscle
+
+[Term]
+id: MA:0003275
+name: tensor fasciae antebrachii
+xref: EMAPA:36183
+is_a: MA:0000606 ! upper arm muscle
+
+[Term]
+id: MA:0003276
+name: extensor carpi radialis
+xref: EMAPA:36187
+is_a: MA:0000600 ! lower arm muscle
+
+[Term]
+id: MA:0003277
+name: flexor digitorum superficialis
+xref: EMAPA:36202
+is_a: MA:0000600 ! lower arm muscle
+
+[Term]
+id: MA:0003278
+name: quadratus femoris
+xref: EMAPA:36241
+is_a: MA:0000684 ! upper leg muscle
+
+[Term]
+id: MA:0003279
+name: flexor digitorum brevis
+xref: EMAPA:36247
+is_a: MA:0000678 ! lower leg muscle
+
+[Term]
+id: MA:0003280
+name: levator palpebrae superioris
+xref: EMAPA:36652
+is_a: MA:0000269 ! eyelid muscle
+
+[Term]
+id: MA:0003281
+name: bulbospongiosus
+xref: EMAPA:37454
+is_a: MA:0000358 ! liver
+
+[Term]
+id: MA:0003282
+name: epineurium
+xref: EMAPA:37848
+is_a: MA:0000011 ! connective tissue
+
+[Term]
+id: MA:0003283
+name: perineurium
+xref: EMAPA:37849
+is_a: MA:0000011 ! connective tissue
+
+[Term]
+id: MA:0003284
+name: retrosplenial cortex
+xref: EMAPA:36772
+is_a: MA:0000187 ! neocortex region
+
+[Term]
+id: MA:0003285
+name: infralimbic area
+xref: EMAPA:38071
+is_a: MA:0000187 ! neocortex region
+
+[Term]
+id: MA:0003286
+name: lateral olfactory tract
+xref: EMAPA:38248
+is_a: MA:0000975 ! olfactory tract
+
+[Term]
+id: MA:0003287
+name: cerebellum molecular layer
+xref: EMAPA:35221
+is_a: MA:0000201 ! cerebellar layer
+
+[Term]
+id: MA:0003288
+name: superior cerebellar peduncle
+xref: EMAPA:36899
+is_a: MA:0002742 ! cerebellar peduncle
+
+[Term]
+id: MA:0003289
+name: cerebellum interpositus nucleus
+xref: EMAPA:37819
+is_a: MA:0000203 ! deep cerebellar nucleus
+
+[Term]
+id: MA:0003290
+name: paramedian lobule
+xref: EMAPA:37403
+is_a: MA:0002967 ! cerebellum hemisphere lobule
+
+[Term]
+id: MA:0003291
+name: hippocampus molecular layer
+xref: EMAPA:35408
+is_a: MA:0002927 ! medial amygdaloid nucleus
+
+[Term]
+id: MA:0003292
+name: mandibular lymph node
+xref: EMAPA:36808
+is_a: MA:0000187 ! neocortex region
+
+[Term]
+id: MA:0003293
+name: lymph node primary follicle
+xref: EMAPA:35530
+is_a: MA:0000742 ! lymph node follicle
+
+[Term]
+id: MA:0003294
+name: stomach lesser curvature
+xref: EMAPA:37754
+is_a: MA:0002561 ! stomach region
+
+[Term]
+id: MA:0003295
+name: predentin
+xref: EMAPA:36439
+is_a: MA:0002540 ! tooth substance
+
+[Term]
+id: MA:0003296
+name: pterygoid muscle
+xref: EMAPA:25136
+is_a: MA:0003160 ! facial muscle
+
+[Term]
+id: MA:0003297
+name: cardiac vein
+xref: EMAPA:37131
+is_a: MA:0000067 ! vein
+is_a: MA:0002483 ! heart blood vessel
+
+[Term]
+id: MA:0003298
+name: coronary sinus
+xref: EMAPA:37836
+is_a: MA:0000070 ! venous sinus
+is_a: MA:0002483 ! heart blood vessel
+
+[Term]
+id: MA:0003299
+name: diaphragm central tendon
+xref: EMAPA:17702
+is_a: MA:0000115 ! tendon
+relationship: part_of MA:0001904 ! diaphragm
+
+[Term]
+id: MA:0003300
+name: right lung middle lobe lobar bronchus
+xref: EMAPA:17998
+is_a: MA:0003134 ! right lung lobar bronchus
+relationship: part_of MA:0000430 ! right lung middle lobe
+
+[Term]
+id: MA:0003301
+name: patellar ligament
+xref: EMAPA:18509
+is_a: MA:0003005 ! skeletal ligament
+relationship: part_of MA:0000471 ! knee joint
+
+[Term]
+id: MA:0003302
+name: tensor tympani muscle
+xref: EMAPA:18587
+is_a: MA:0000578 ! head muscle
+relationship: part_of MA:0000253 ! middle ear
+
+[Term]
+id: MA:0003303
+name: rectum mesentery
+xref: EMAPA:18664
+is_a: MA:0003203 ! gut mesentery
+relationship: part_of MA:0000336 ! rectum
+
+[Term]
+id: MA:0003304
+name: jejunum mesentery
+xref: EMAPA:18670
+is_a: MA:0003203 ! gut mesentery
+relationship: part_of MA:0000340 ! jejunum
+
+[Term]
+id: MA:0003305
+name: colon mesentery
+xref: EMAPA:18942
+is_a: MA:0003203 ! gut mesentery
+relationship: part_of MA:0000335 ! colon
+
+[Term]
+id: MA:0003306
+name: dorsal prostate gland
+xref: EMAPA:29808
+is_a: MA:0001738 ! prostate gland lobe
+relationship: part_of MA:0001739 ! prostate gland dorsolateral lobe
+
+[Term]
+id: MA:0003307
+name: endopiriform nucleus
+xref: EMAPA:36311
+is_a: MA:0000811 ! brain nucleus
+relationship: part_of MA:0000193 ! olfactory cortex
+
+[Term]
+id: MA:0003308
+name: spiral artery
+xref: EMAPA:36612
 is_a: MA:0000064 ! artery
+relationship: part_of MA:0000386 ! placenta
+
+[Term]
+id: MA:0003309
+name: pubic symphysis
+xref: EMAPA:37940
+is_a: MA:0001504 ! symphysis
+relationship: part_of MA:0001338 ! pubis
+
+[Term]
+id: MA:0003310
+name: infundibular recess of 3rd ventricle
+xref: EMAPA:16899
+relationship: part_of MA:0000182 ! 3rd ventricle
+
+[Term]
+id: MA:0003311
+name: oral cavity
+xref: EMAPA:17411
+relationship: part_of MA:0000341 ! oral region
+
+[Term]
+id: MA:0003312
+name: lens equatorial epithelium
+xref: EMAPA:17840
+relationship: part_of MA:0001301 ! lens epithelium
+
+[Term]
+id: MA:0003313
+name: anterior spinal artery
+xref: EMAPA:18242
+relationship: part_of MA:0002043 ! spinal artery
+
+[Term]
+id: MA:0003314
+name: epiglottis
+xref: EMAPA:18289
+relationship: part_of MA:0000341 ! oral region
+
+[Term]
+id: MA:0003315
+name: left superior vena cava
+xref: EMAPA:18418
+relationship: part_of MA:0000481 ! superior vena cava
+
+[Term]
+id: MA:0003316
+name: right superior vena cava
+xref: EMAPA:18419
+relationship: part_of MA:0000481 ! superior vena cava
+
+[Term]
+id: MA:0003317
+name: epithalamic recess
+xref: EMAPA:18542
+relationship: part_of MA:0000172 ! epithalamus
+
+[Term]
+id: MA:0003318
+name: anterior communicating artery
+xref: EMAPA:18599
+relationship: part_of MA:0001938 ! communicating artery
+
+[Term]
+id: MA:0003319
+name: hair
+xref: EMAPA:18769
+relationship: part_of MA:0000014 ! integumental system
+
+[Term]
+id: MA:0003320
+name: foramen ovale of chondrocranium
+xref: EMAPA:18711
+relationship: part_of MA:0000317 ! chondrocranium
+
+[Term]
+id: MA:0003321
+name: foramen rotundum
+xref: EMAPA:18712
+relationship: part_of MA:0000317 ! chondrocranium
+
+[Term]
+id: MA:0003322
+name: jugular foramen
+xref: EMAPA:18713
+relationship: part_of MA:0000317 ! chondrocranium
+
+[Term]
+id: MA:0003323
+name: orbital fissure
+xref: EMAPA:18717
+relationship: part_of MA:0000318 ! viscerocranium
+
+[Term]
+id: MA:0003324
+name: xiphisternum
+xref: EMAPA:18725
+relationship: part_of MA:0001331 ! sternum
+
+[Term]
+id: MA:0003325
+name: sublingual caruncle
+xref: EMAPA:18961
+relationship: part_of MA:0000341 ! oral region
+
+[Term]
+id: MA:0003326
+name: hypoglossal canal
+xref: EMAPA:19012
+relationship: part_of MA:0000317 ! chondrocranium
+
+[Term]
+id: MA:0003327
+name: incisive canal
+xref: EMAPA:19034
+relationship: part_of MA:0002477 ! hard palate
+
+[Term]
+id: MA:0003328
+name: cavernous sinus
+xref: EMAPA:19059
+relationship: part_of MA:0000070 ! venous sinus
+
+[Term]
+id: MA:0003329
+name: larynx aditus
+xref: EMAPA:19091
+relationship: part_of MA:0000414 ! larynx
+
+[Term]
+id: MA:0003330
+name: mandibular canal
+xref: EMAPA:19161
+relationship: part_of MA:0001487 ! mandible
+
+[Term]
+id: MA:0003331
+name: vocal folds
+xref: EMAPA:19181
+relationship: part_of MA:0000414 ! larynx
+
+[Term]
+id: MA:0003332
+name: pituitary fossa
+xref: EMAPA:19195
+relationship: part_of MA:0000317 ! chondrocranium
+
+[Term]
+id: MA:0003333
+name: cauda epididymis
+xref: EMAPA:19292
+relationship: part_of MA:0000397 ! epididymis
+
+[Term]
+id: MA:0003334
+name: corpus epididymis
+xref: EMAPA:19293
+relationship: part_of MA:0000397 ! epididymis
+
+[Term]
+id: MA:0003335
+name: proximal radio-ulnar joint
+xref: EMAPA:19317
+relationship: part_of MA:0003145 ! radio-ulnar joint
+
+[Term]
+id: MA:0003336
+name: annular ligament
+xref: EMAPA:19322
+relationship: part_of MA:0003146 ! proximal radio-ulnar joint
+
+[Term]
+id: MA:0003337
+name: head of humerus
+xref: EMAPA:25050
+relationship: part_of MA:0001356 ! humerus
+
+[Term]
+id: MA:0003338
+name: coracoid process
+xref: EMAPA:25121
+relationship: part_of MA:0001330 ! scapula
+
+[Term]
+id: MA:0003339
+name: glenoid fossa of scapula
+xref: EMAPA:25122
+relationship: part_of MA:0001330 ! scapula
+
+[Term]
+id: MA:0003340
+name: septum of scrotum
+xref: EMAPA:29745
+relationship: part_of MA:0000409 ! scrotum
+
+[Term]
+id: MA:0003341
+name: corpus cavernosum of glans penis
+xref: EMAPA:29856
+relationship: part_of MA:0002726 ! glans penis
+
+[Term]
+id: MA:0003342
+name: body of clitoris
+xref: EMAPA:30821
+relationship: part_of MA:0000382 ! clitoris
+
+[Term]
+id: MA:0003343
+name: glans clitoris
+xref: EMAPA:30829
+relationship: part_of MA:0000382 ! clitoris
+
+[Term]
+id: MA:0003344
+name: brain subarachnoid space
+xref: EMAPA:32666
+relationship: part_of MA:0000812 ! brain marginal zone
+
+[Term]
+id: MA:0003345
+name: dermis papillary layer
+xref: EMAPA:35282
+relationship: part_of MA:0000152 ! dermis
+
+[Term]
+id: MA:0003346
+name: alveolar septum
+xref: EMAPA:35433
+relationship: part_of MA:0000416 ! alveolar system
+
+[Term]
+id: MA:0003347
+name: liver lobule
+xref: EMAPA:35499
+relationship: part_of MA:0000366 ! liver parenchyma
+
+[Term]
+id: MA:0003348
+name: interventricular foramen
+xref: EMAPA:36067
+relationship: part_of MA:0000170 ! forebrain
+
+[Term]
+id: MA:0003349
+name: foramen transversarium
+xref: EMAPA:36272
+relationship: part_of MA:0000311 ! cervical vertebra
+
+[Term]
+id: MA:0003350
+name: visual cortex
+xref: EMAPA:36446
+relationship: part_of MA:0000913 ! occipital cortex
+
+[Term]
+id: MA:0003351
+name: prelimbic area
+xref: EMAPA:36447
+relationship: part_of MA:0002754 ! neocortex
+
+[Term]
+id: MA:0003352
+name: hair follicle dermal papilla
+xref: EMAPA:36484
+relationship: part_of MA:0000154 ! hair follicle
+
+[Term]
+id: MA:0003353
+name: mandible condylar process
+xref: EMAPA:36572
+relationship: part_of MA:0002815 ! mandible ramus
+
+[Term]
+id: MA:0003354
+name: corpus cavernosum of penis
+xref: EMAPA:36632
+relationship: part_of MA:0000408 ! penis
+
+[Term]
+id: MA:0003355
+name: vomeronasal branch of olfactory nerve
+xref: EMAPA:36661
+relationship: part_of MA:0001096 ! olfactory I nerve
+
+[Term]
+id: MA:0003356
+name: somatosensory cortex
+xref: EMAPA:36731
+relationship: part_of MA:0000916 ! parietal cortex
+
+[Term]
+id: MA:0003357
+name: iridocorneal angle
+xref: EMAPA:36747
+relationship: part_of MA:0002484 ! eye anterior segment
+
+[Term]
+id: MA:0003358
+name: mandible head
+xref: EMAPA:36942
+relationship: part_of MA:0000816 ! brain pia mater
+
+[Term]
+id: MA:0003359
+name: mandible coronoid process
+xref: EMAPA:36944
+relationship: part_of MA:0000815 ! brain dura mater
+
+[Term]
+id: MA:0003360
+name: otolithic membrane
+xref: EMAPA:36961
+relationship: part_of MA:0000245 ! vestibular labyrinth
+
+[Term]
+id: MA:0003361
+name: pancreas vasculature
+xref: EMAPA:37037
+relationship: part_of MA:0000120 ! pancreas
+
+[Term]
+id: MA:0003362
+name: paraflocculus
+xref: EMAPA:37402
+relationship: part_of MA:0000200 ! cerebellum hemisphere
+
+[Term]
+id: MA:0003363
+name: body of sternum
+xref: EMAPA:37443
+relationship: part_of MA:0001331 ! sternum
+
+[Term]
+id: MA:0003364
+name: corniculate cartilage
+xref: EMAPA:37484
+relationship: part_of MA:0001754 ! larynx connective tissue
+
+[Term]
+id: MA:0003365
+name: cutaneous muscle
+xref: EMAPA:37500
+relationship: part_of MA:0002888 ! muscular system
+
+[Term]
+id: MA:0003366
+name: respiratory system basal lamina
+xref: EMAPA:37571
+relationship: part_of MA:0001815 ! respiratory system basement membrane
+
+[Term]
+id: MA:0003367
+name: lymph node follicular mantle
+xref: EMAPA:37661
+relationship: part_of MA:0000744 ! lymph node secondary follicle
+
+[Term]
+id: MA:0003368
+name: tympanic cavity
+xref: EMAPA:37778
+relationship: part_of MA:0000253 ! middle ear
+
+[Term]
+id: MA:0003369
+name: cingulum bundle
+xref: EMAPA:37828
+relationship: part_of MA:0000203 ! deep cerebellar nucleus
+
+[Term]
+id: MA:0003370
+name: conjunctival fornix
+xref: EMAPA:37834
+relationship: part_of MA:0000265 ! conjunctiva
+
+[Term]
+id: MA:0003371
+name: corneo-scleral junction
+xref: EMAPA:37835
+relationship: part_of MA:0000261 ! eye
+
+[Term]
+id: MA:0003372
+name: crista terminalis
+xref: EMAPA:37837
+relationship: part_of MA:0000075 ! heart right atrium
+
+[Term]
+id: MA:0003373
+name: foramen magnum
+xref: EMAPA:37868
+relationship: part_of MA:0001468 ! occipital bone
+
+[Term]
+id: MA:0003374
+name: head of fibula
+xref: EMAPA:37890
+relationship: part_of MA:0001360 ! fibula
+
+[Term]
+id: MA:0003375
+name: body of fibula
+xref: EMAPA:37892
+relationship: part_of MA:0001360 ! fibula
+
+[Term]
+id: MA:0003376
+name: lateral malleolus of fibula
+xref: EMAPA:37893
+relationship: part_of MA:0001360 ! fibula
+
+[Term]
+id: MA:0003377
+name: epiphyseal plate ossification zone
+xref: EMAPA:37896
+relationship: part_of MA:0002869 ! presacral vertebra
+
+[Term]
+id: MA:0003378
+name: lymph node medullary sinus
+xref: EMAPA:37898
+relationship: part_of MA:0000745 ! lymph node medulla
+
+[Term]
+id: MA:0003379
+name: epaxial musculature
+xref: EMAPA:37851
+relationship: part_of MA:0000541 ! male urogenital muscle
+
+[Term]
+id: MA:0003380
+name: nasal concha of ethmoid bone
+xref: EMAPA:37914
+relationship: part_of MA:0001483 ! ethmoid bone
+
+[Term]
+id: MA:0003381
+name: palatine process of maxilla
+xref: EMAPA:37932
+relationship: part_of MA:0001491 ! maxilla
+
+[Term]
+id: MA:0003382
+name: vagina orifice
+xref: EMAPA:37983
+relationship: part_of MA:0000394 ! vagina
+
+[Term]
+id: MA:0003383
+name: meniscus of knee
+xref: EMAPA:38005
+relationship: part_of MA:0000471 ! knee joint
+
+[Term]
+id: MA:0003384
+name: dental alveolus
+xref: EMAPA:38087
+relationship: part_of MA:0003119 ! alveolar process
+
+[Term]
+id: MA:0003385
+name: subpallium
+xref: EMAPA:38193
+relationship: part_of MA:0000183 ! telencephalon
+
+[Term]
+id: MA:0003386
+name: hippocampus alveus
+xref: EMAPA:38245
+relationship: part_of MA:0000191 ! hippocampus
+
+[Term]
+id: MA:0003387
+name: lens cortex
+xref: EMAPA:38270
+relationship: part_of MA:0000275 ! lens
+
+[Term]
+id: MA:0003388
+name: glia limitans
+xref: EMAPA:38294
+relationship: part_of MA:0000167 ! central nervous system
+
+[Term]
+id: MA:0003389
+name: occipital bone squamous part
+xref: EMAPA:25113
+relationship: part_of MA:0001468 ! occipital bone
+
+[Term]
+id: MA:0003390
+name: temporal bone squamous part
+xref: EMAPA:18021
+relationship: part_of MA:0001476 ! temporal bone
 
 [Typedef]
 id: part_of
