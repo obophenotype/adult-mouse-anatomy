@@ -19941,7 +19941,7 @@ is_a: MA:0000064 ! artery
 [Term]
 id: MA:0003261
 name: median sacral artery
-xref: EMAPA:19214	
+xref: EMAPA:19214
 is_a: MA:0000064 ! artery
 
 [Term]
@@ -19978,13 +19978,13 @@ is_a: MA:0000067 ! vein
 id: MA:0003267
 name: inferior labial artery
 xref: EMAPA:37429
-is_a: MA:0001987 ! Labial artery
+is_a: MA:0001987 ! labial artery
 
 [Term]
 id: MA:0003268
 name: superior labial artery
 xref: EMAPA:37430
-is_a: MA:0001987 ! Labial artery
+is_a: MA:0001987 ! labial artery
 
 [Term]
 id: MA:0003269
@@ -20062,7 +20062,7 @@ is_a: MA:0000269 ! eyelid muscle
 id: MA:0003281
 name: bulbospongiosus
 xref: EMAPA:37454
-is_a: MA:0000358 ! perineal muscle
+is_a: MA:0000358 ! liver
 
 [Term]
 id: MA:0003282
@@ -20098,7 +20098,7 @@ is_a: MA:0000975 ! olfactory tract
 id: MA:0003287
 name: cerebellum molecular layer
 xref: EMAPA:35221
-is_a: MA:0000201 ! cerebellum layer
+is_a: MA:0000201 ! cerebellar layer
 
 [Term]
 id: MA:0003288
@@ -20122,13 +20122,13 @@ is_a: MA:0002967 ! cerebellum hemisphere lobule
 id: MA:0003291
 name: hippocampus molecular layer
 xref: EMAPA:35408
-is_a: MA:0002927 ! hippocampus layer
+is_a: MA:0002927 ! medial amygdaloid nucleus
 
 [Term]
 id: MA:0003292
 name: mandibular lymph node
 xref: EMAPA:36808
-is_a: MA:0000187 ! lymph node
+is_a: MA:0000187 ! neocortex region
 
 [Term]
 id: MA:0003293
@@ -20312,12 +20312,6 @@ xref: EMAPA:18711
 relationship: part_of MA:0000317 ! chondrocranium
 
 [Term]
-id: MA:0003320
-name: foramen ovale of chondrocranium
-xref: EMAPA:18711
-relationship: part_of MA:0000317 ! chondrocranium
-
-[Term]
 id: MA:0003321
 name: foramen rotundum
 xref: EMAPA:18712
@@ -20459,7 +20453,7 @@ relationship: part_of MA:0000382 ! clitoris
 id: MA:0003344
 name: brain subarachnoid space
 xref: EMAPA:32666
-relationship: part_of MA:0000812 ! brain meninges
+relationship: part_of MA:0000812 ! brain marginal zone
 
 [Term]
 id: MA:0003345
@@ -20543,13 +20537,13 @@ relationship: part_of MA:0002484 ! eye anterior segment
 id: MA:0003358
 name: mandible head
 xref: EMAPA:36942
-relationship: part_of MA:0000816 ! mandible condylar process
+relationship: part_of MA:0000816 ! brain pia mater
 
 [Term]
 id: MA:0003359
 name: mandible coronoid process
 xref: EMAPA:36944
-relationship: part_of MA:0000815 ! mandible ramus
+relationship: part_of MA:0000815 ! brain dura mater
 
 [Term]
 id: MA:0003360
@@ -20585,7 +20579,7 @@ relationship: part_of MA:0001754 ! larynx connective tissue
 id: MA:0003365
 name: cutaneous muscle
 xref: EMAPA:37500
-relationship: part_of MA:0002888 ! muscle system
+relationship: part_of MA:0002888 ! muscular system
 
 [Term]
 id: MA:0003366
@@ -20609,7 +20603,7 @@ relationship: part_of MA:0000253 ! middle ear
 id: MA:0003369
 name: cingulum bundle
 xref: EMAPA:37828
-relationship: part_of MA:0000203 ! cerebral hemisphere white matter
+relationship: part_of MA:0000203 ! deep cerebellar nucleus
 
 [Term]
 id: MA:0003370
@@ -20657,7 +20651,7 @@ relationship: part_of MA:0001360 ! fibula
 id: MA:0003377
 name: epiphyseal plate ossification zone
 xref: EMAPA:37896
-relationship: part_of MA:0002869 ! long bone epiphyseal plate
+relationship: part_of MA:0002869 ! presacral vertebra
 
 [Term]
 id: MA:0003378
@@ -20669,7 +20663,7 @@ relationship: part_of MA:0000745 ! lymph node medulla
 id: MA:0003379
 name: epaxial musculature
 xref: EMAPA:37851
-relationship: part_of MA:0000541 ! trunk muscle
+relationship: part_of MA:0000541 ! male urogenital muscle
 
 [Term]
 id: MA:0003380
@@ -20741,3 +20735,4 @@ relationship: part_of MA:0001476 ! temporal bone
 id: part_of
 name: part of
 is_transitive: true
+
