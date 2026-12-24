@@ -14,15 +14,20 @@ bin/
 
 .github/token.txt
 
+/ma.owl
+/ma.obo
 /ma.json
 /ma.db
+/ma-base.*
 /ma-basic.*
+/ma-full.*
 /ma-simple.*
 /ma-simple-non-classified.*
 /mappings/
 /patterns/
 /reports/
 /subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
@@ -46,6 +51,7 @@ src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-ma-edit.owl
 src/ontology/ma-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
